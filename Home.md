@@ -1,4 +1,5 @@
 Welcome to the osic-clouds wiki!
+Current wait time == 
 
 Installation Guides
 
